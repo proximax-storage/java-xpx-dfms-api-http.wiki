@@ -14,3 +14,17 @@ replicator nodes
 * replicator-3: 54.254.169.143
 * replicator-4: 54.254.253.62
 * replicator-5: 54.254.207.136
+
+### info from Shin
+
+Bcstage1.xpxsirius.io has been updated to v0.5.1
+
+I've deployed 3 dfmsr:
+
+* stg-dfmsr1.xpxsirius.io
+* stg-dfmsr2.xpxsirius.io
+* stg-dfmsr3.xpxsirius.io
+
+P2p port is 64666
+
+API port 6466
