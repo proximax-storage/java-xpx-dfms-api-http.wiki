@@ -28,3 +28,10 @@ I've deployed 3 dfmsr:
 P2p port is 64666
 
 API port 6466
+
+### Test against localhost DFMS instance
+
+1. start local chain
+  * checkout https://github.com/proximax-storage/xpx-testnet and follow readme to start up local chain node
+  * run `docker run --rm --name=dfms --network=proximax-net -p 6366:6366 proximax/sirius-storage-drive:v0.6.3 dfms --test --ledger-addr=http://rest-api.proximax.com:3000`
+  * now you can connect the dfms api client to localhost:6366
