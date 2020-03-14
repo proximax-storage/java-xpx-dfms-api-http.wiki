@@ -11,6 +11,12 @@ Welcome to the java-xpx-dfms-api-http wiki!
 
 Upload to non-existent directory results in cryptic BrokenPipe exception. use `makeDir` to create directory for upload.
 
+### Test against localhost DFMS instance
+
+  * checkout https://github.com/proximax-storage/xpx-testnet and follow readme to start up local chain node
+  * run `docker run --rm --name=dfms --network=proximax-net -p 6366:6366 proximax/sirius-storage-dfms:v0.6.4.1 dfms --test --ledger-addr=http://rest-api.proximax.com:3000`
+  * now you can connect the dfms api client to localhost:6366
+
 ### Infrastructure info
 
 outdated (yet likely still useful) openapi definition of the api
@@ -41,9 +47,3 @@ I've deployed 3 dfmsr:
 P2p port is 64666
 
 API port 6466
-
-### Test against localhost DFMS instance
-
-  * checkout https://github.com/proximax-storage/xpx-testnet and follow readme to start up local chain node
-  * run `docker run --rm --name=dfms --network=proximax-net -p 6366:6366 proximax/sirius-storage-dfms:v0.6.4.1 dfms --test --ledger-addr=http://rest-api.proximax.com:3000`
-  * now you can connect the dfms api client to localhost:6366
