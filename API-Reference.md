@@ -89,7 +89,7 @@ drive.move(CONTRACT, "foo/bar", "foo/bar.png").timeout(30, TimeUnit.SECONDS).blo
 ### Copy content (`drive/cp`)
 
 ```java
-// rename the file bar to backup
+// copy the file bar to backup inside the foo directory
 drive.move(CONTRACT, "foo/bar", "foo/backup").timeout(30, TimeUnit.SECONDS).blockingAwait();
 ```
 
