@@ -4,7 +4,7 @@ See also [JavaDoc](https://proximax-storage.github.io/java-xpx-dfms-api-http/jav
 
 ## Central storage interface ##
 
-SDK provides notion of `StorageAPI` which is then used to create instances of all the services provided by the blockchain.
+SDK provides notion of `StorageAPI` which is then used to create instances of all the services provided by the DFMS storage server.
 
 ### Sample service retrieval
 
