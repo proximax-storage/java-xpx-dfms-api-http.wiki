@@ -1,12 +1,31 @@
-Welcome to the java-xpx-dfms-api-http wiki!
+Official ProximaX DFMS Storage Java SDK
 
-### Key facts on the use of api
+The ProximaX DFMS Storage Java SDK is a Java library for interacting with the DFMS storage servers. It provides complete library set coverage, and supports synchronous and asynchronous requests. This SDK can be used with JVM-based languages like Java, Kotlin, Scala and in Android applications.
 
-`drive/add` operation adds on a path. That means upload of directory/file renames that directory to be available on given path. That means 
+## Use the library ##
 
-* upload of directory 'bar` to path `foo` will make that directory content available on path `foo/bar`
-* upload of file 'bar` to path `foo` will make that file available on path 'foo'
-* original file/directory name is lost so make sure that you preserve file extension etc.
-* upload of directory to existing path will fail (i.e. content of uploaded directory is not merged to existing directory)
+Latest version of the library is **unpublished** (latest snapshot release from master is **unpublished-SNAPSHOT**)
 
-Upload to non-existent directory results in cryptic BrokenPipe exception. use `makeDir` to create directory for upload.
+This library requires use of Java8. Library is published as follows: 
+* releases are published to [Maven Central](https://search.maven.org/search?q=a:java-xpx-dfms-api-http) 
+* [snapshots](https://oss.sonatype.org/content/repositories/snapshots/io/proximax/java-xpx-dfms-api-http/) of master branch are published to [sonatype snapshot repository](https://oss.sonatype.org/content/repositories/snapshots).
+
+Documentation is available here
+
+* [[API reference section|API reference]] provides walk-through of the SDK use
+* Check [integration tests](https://github.com/proximax-storage/java-xpx-dfms-api-http/tree/master/src/e2e/java/io/proximax/dfms) for working examples how to use the library
+* Latest JavaDoc is published [here](https://proximax-storage.github.io/java-xpx-dfms-api-http/javadoc/) but you can also use JavaDoc jar from specific [release](https://github.com/proximax-storage/java-xpx-dfms-api-http/releases)
+
+See [README](https://github.com/proximax-storage/java-xpx-dfms-api-http/blob/master/README.md) for instructions on how to include library and its dependencies in your build.
+
+## Contribution ##
+
+We'd love to get more people involved in the project. Please feel free to [raise issue](https://github.com/proximax-storage/java-xpx-dfms-api-http/issues/new) or PR and we'll review your contribution. 
+
+See [[Development]] page for details on how to build the library and verify that your changes meet requirements.
+
+## License ##
+
+Project is licensed under Apache License Version 2.0. See [LICENSE](https://github.com/proximax-storage/java-xpx-chain-sdk/blob/master/LICENSE) file for details.
+
+<p align="right"><i><sub>Copyright (c) 2020 ProximaX Limited</sub></i></p>
