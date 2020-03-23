@@ -1,3 +1,16 @@
+### Gaps in API understanding
+
+`drive/stat` response provides item cid as object with property `"/"`. What is that for and how should I handle it? Is it always `/` or can the property name change? Have not seen it change so I made static mapping
+
+Contract field `duration` - number but what does it represent? do I expose it just as a number?
+
+PublicKey -> Cid conversion requires some proximax codec. How does that work?
+
+Which endpoints should be implemented by the java dfms http api? I see
+* drive - 
+* contract - I am not clear on implementation of 
+* network
+
 ### Test against localhost DFMS instance
 
   * checkout https://github.com/proximax-storage/xpx-testnet and follow readme to start up local chain node
