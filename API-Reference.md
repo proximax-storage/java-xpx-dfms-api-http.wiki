@@ -17,7 +17,7 @@ DriveRepository driveRepo = api.createDriveRepository();
 ContractRepository contractRepo = api.createContractRepository();
 ```
 
-## Contract
+### Contract
 
 Examples assume that `CONTRACT` constant is available for example as follows
 
