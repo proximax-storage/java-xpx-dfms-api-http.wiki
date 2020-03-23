@@ -16,6 +16,15 @@ StorageApi api = new StorageApi(new URL("http://localhost:6366"));
 DriveRepository driveRepo = api.createDriveRepository();
 ContractRepository contractRepo = api.createContractRepository();
 ```
+
+## Contract
+
+Examples assume that `CONTRACT` constant is available for example as follows
+
+```java
+   private static final Cid CONTRACT = Cid.decode("baegbeibondkkrhxfprzwrlgxxltavqhweh2ylhu4hgo5lxjxpqbpfsw2lu");
+```
+
 ## Contract operations
 
 ### Get contract (`contract/get`)
@@ -37,12 +46,6 @@ List<Cid> listedCids = contractRepo.list().timeout(30, TimeUnit.SECONDS).blockin
 ## Drive operations
 
 All drive operations require specification of contract to use. Contract identifies virtual disk where data get placed. Data get placed on or retrieved from a specified path.
-
-Examples assume that `CONTRACT` constant is available for example as follows
-
-```java
-   private static final Cid CONTRACT = Cid.decode("baegbeibondkkrhxfprzwrlgxxltavqhweh2ylhu4hgo5lxjxpqbpfsw2lu");
-```
 
 ### Add content (`drive/add`)
 
