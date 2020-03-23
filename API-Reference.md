@@ -18,8 +18,6 @@ ContractRepository contractRepo = api.createContractRepository();
 ```
 ## Contract operations
 
-Contracts govern 
-
 ### Get contract (`contract/get`)
 
 Retrieve information about specific contract
