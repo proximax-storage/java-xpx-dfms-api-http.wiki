@@ -4,7 +4,7 @@ The ProximaX DFMS Storage Java SDK is a Java library for interacting with the DF
 
 ## Use the library ##
 
-Latest version of the library is **unpublished** (latest snapshot release from master is **unpublished-SNAPSHOT**)
+Latest version of the library is **unpublished** (latest snapshot release from master is **0.1.0-SNAPSHOT**)
 
 This library requires use of Java8. Library is published as follows: 
 * releases are published to [Maven Central](https://search.maven.org/search?q=a:java-xpx-dfms-api-http) 
