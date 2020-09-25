@@ -17,6 +17,17 @@ Which endpoints should be implemented by the java dfms http api? I see
   * run `docker run --rm --name=dfms --network=proximax-net -p 6366:6366 proximax/sirius-storage-dfms:v0.6.4.1 dfms --test --ledger-addr=http://rest-api.proximax.com:3000`
   * now you can connect the dfms api client to localhost:6366
 
+### Full setup with replicators
+
+Start dfms client and 3 dfms replicators (for contracts with 3 replicas)
+
+```sh
+docker run --rm -d --name=dfmsc --network=proximax-net -p 6366:6366 proximax/sirius-storage-dfms:v0.8.0-rc6 dfms --test --ledger-addr=http://rest-api.proximax.com:3000 --k=2C8178EF9ED7A6D30ABDC1E4D30D68B05861112A98B1629FBE2C8D16FDE97A1C
+docker run --rm -d --name=dfmsr1 --network=proximax-net -p 6400:6466 proximax/sirius-storage-dfmsr:v0.8.0-rc6 dfmsr --test --ledger-addr=http://rest-api.proximax.com:3000 --k=A97B139EB641BCC841A610231870925EB301BA680D07BBCF9AEE83FAA5E9FB43
+docker run --rm -d --name=dfmsr2 --network=proximax-net -p 6401:6466 proximax/sirius-storage-dfmsr:v0.8.0-rc6 dfmsr --test --ledger-addr=http://rest-api.proximax.com:3000 --k=85CFAB0E6079DAA58D7FF0990ACA64E571EC58527A16DB9391C87C436261190C
+docker run --rm -d --name=dfmsr3 --network=proximax-net -p 6402:6466 proximax/sirius-storage-dfmsr:v0.8.0-rc6 dfmsr --test --ledger-addr=http://rest-api.proximax.com:3000 --k=F298D670CBF6CD7C2C6ED843D7CE9E24954E90F5CA175C8468B3FCE92BFA2753
+```
+
 ### Infrastructure info
 
 outdated (yet likely still useful) openapi definition of the api
