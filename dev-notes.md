@@ -19,6 +19,7 @@ Which endpoints should be implemented by the java dfms http api? I see
 
 ### Create new contract
 
+1. checkout https://github.com/proximax-storage/xpx-testnet and follow readme to start up local chain node
 1. Decide on what contract you are to create (assuming 3 replicas)
 2. Start DFMS client and 3 replicator nodes (each replicator has different private key (with funds) specified via the `-k` argument
 ```sh
