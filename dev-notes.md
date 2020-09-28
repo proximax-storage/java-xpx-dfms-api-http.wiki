@@ -20,21 +20,21 @@ Which endpoints should be implemented by the java dfms http api? I see
 ### Create new contract
 
 1. checkout https://github.com/proximax-storage/xpx-testnet and follow readme to start up local chain node
-1. Decide on what contract you are to create (assuming 3 replicas)
-2. Start DFMS client and 3 replicator nodes (each replicator has different private key (with funds) specified via the `-k` argument
+2. Decide on what contract you are to create (assuming 3 replicas meaning we need 3 replicators)
+3. Start DFMS client and 3 replicator nodes (each replicator has different private key (with funds) specified via the `-k` argument
 ```sh
 docker run --rm -d --name=dfmsc  --network=proximax-net -p 6366:6366 proximax/sirius-storage-dfms:v0.8.0-rc6  dfms  --test --ledger-addr=http://rest-api.proximax.com:3000 --k=ABCDEF1234567890ABCDEF1234567890ABCDEF1234567890ABCDEF1234567890
 docker run --rm -d --name=dfmsr1 --network=proximax-net -p 6400:6466 proximax/sirius-storage-dfmsr:v0.8.0-rc6 dfmsr --test --ledger-addr=http://rest-api.proximax.com:3000 --k=BCDEF1234567890ABCDEF1234567890ABCDEF1234567890ABCDEF1234567890A
 docker run --rm -d --name=dfmsr2 --network=proximax-net -p 6401:6466 proximax/sirius-storage-dfmsr:v0.8.0-rc6 dfmsr --test --ledger-addr=http://rest-api.proximax.com:3000 --k=CDEF1234567890ABCDEF1234567890ABCDEF1234567890ABCDEF1234567890AB
 docker run --rm -d --name=dfmsr3 --network=proximax-net -p 6402:6466 proximax/sirius-storage-dfmsr:v0.8.0-rc6 dfmsr --test --ledger-addr=http://rest-api.proximax.com:3000 --k=DEF1234567890ABCDEF1234567890ABCDEF1234567890ABCDEF1234567890ABC
 ```
-3. Connect all 3 replicators to the DFMS node (dfmsc logs the multiaddr)
+4. Connect all 3 replicators to the DFMS node (dfmsc logs the multiaddr)
 ```
 POST http://localhost:6400/api/v1/net/connect?arg=%2Fip4%2F10.10.0.1%2Ftcp%2F63666%2Fp2p%2F12D3L7AV4YzCg2foDgWqFxqWoSs35JJem7Zo9t75UbQTSzZH1WZh
 POST http://localhost:6401/api/v1/net/connect?arg=%2Fip4%2F10.10.0.1%2Ftcp%2F63666%2Fp2p%2F12D3L7AV4YzCg2foDgWqFxqWoSs35JJem7Zo9t75UbQTSzZH1WZh
 POST http://localhost:6402/api/v1/net/connect?arg=%2Fip4%2F10.10.0.1%2Ftcp%2F63666%2Fp2p%2F12D3L7AV4YzCg2foDgWqFxqWoSs35JJem7Zo9t75UbQTSzZH1WZh
 ```
-4. compose the contract
+5. compose the contract
 ```
 POST http://localhost:6366/api/v1/contract/compose?arg=1000000&arg=432000s&replicas=3
 ```
