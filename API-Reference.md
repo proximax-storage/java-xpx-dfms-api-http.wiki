@@ -4,17 +4,18 @@ See also [JavaDoc](https://proximax-storage.github.io/java-xpx-dfms-api-http/jav
 
 ## Central storage interface ##
 
-SDK provides notion of `StorageAPI` which is then used to create instances of all the services provided by the DFMS storage server.
+SDK provides support for 2 types of nodes `DFMSClient` and `DFMSReplicator` which are then used to create instances of all the services provided by respective node type.
 
 ### Sample service retrieval
 
-Here is example how to create some of the services
+Here is example how to create some of the services of DFMSClient node
 ```java
-// create instance of the API
-StorageApi api = new StorageApi(new URL("http://localhost:6366"));
-// create instances of the services to access the network
-DriveRepository driveRepo = api.createDriveRepository();
+// create instance of the client API
+DFMSClient client = new DFMSClient(new URL("http://localhost:6366"));
+// create instances of the services to access the resources
 ContractRepository contractRepo = api.createContractRepository();
+DriveRepository driveRepo = api.createDriveRepository();
+NetworkRepository contractRepo = api.createNetworkRepository();
 ```
 
 ### Contract
