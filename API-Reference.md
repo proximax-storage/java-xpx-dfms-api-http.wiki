@@ -2,7 +2,7 @@
 
 See also [JavaDoc](https://proximax-storage.github.io/java-xpx-dfms-api-http/javadoc/) for SDK documentation.
 
-## Central storage interface ##
+## Central node interfaces ##
 
 SDK provides support for 2 types of nodes `DFMSClient` and `DFMSReplicator` which are then used to create instances of all the services provided by respective node type.
 
