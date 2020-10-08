@@ -13,9 +13,9 @@ Here is example how to create some of the services of DFMSClient node
 // create instance of the client API
 DFMSClient client = new DFMSClient(new URL("http://localhost:6366"));
 // create instances of the services to access the resources
-ContractRepository contractRepo = api.createContractRepository();
-DriveRepository driveRepo = api.createDriveRepository();
-NetworkRepository contractRepo = api.createNetworkRepository();
+ContractClientServices contractRepo = api.createContractClientServices();
+DriveServices driveRepo = api.createDriveServices();
+NetworkServices contractRepo = api.createNetworkServices();
 ```
 
 ### Contract
